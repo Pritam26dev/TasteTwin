@@ -39,3 +39,22 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+node_modules/
+.next/
+out/
+
+.env*
+!.env.example
+
+/src/generated/prisma/
+
+*.log
+
+.env*
+!.env.example
+node_modules/
+.next/
+out/
+.neon
+/src/generated/prisma/
